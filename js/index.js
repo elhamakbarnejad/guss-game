@@ -63,7 +63,8 @@ const resetBtn = document.querySelector(".reset");
 let j = 0;
 let guess = 3;
 let score = 0;
-let k=0
+let k=0;
+let m=1;
 
 const mainFunction = () => {
   if (j < questions.length) {
